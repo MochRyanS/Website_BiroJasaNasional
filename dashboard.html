@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Admin — Biro Jasa Nasional</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <div class="dashboard-page">
+        <!-- Dashboard Header -->
+        <header class="dashboard-header">
+            <div class="dashboard-header-inner">
+                <h1>📋 Dashboard Admin</h1>
+                <div style="display:flex;align-items:center;gap:12px;">
+                    <a href="index.html" style="font-size:0.88rem;color:#7A6A5A;font-weight:600;">← Lihat Website</a>
+                    <button class="btn-logout" id="logoutBtn">Logout</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Dashboard Content -->
+        <div class="dashboard-content">
+            <div class="dashboard-grid">
+                <!-- Add New Service Form -->
+                <div class="dash-card">
+                    <h2>➕ Tambah Jasa Baru</h2>
+
+                    <div class="success-msg" id="successMsg">
+                        ✅ Jasa baru berhasil ditambahkan!
+                    </div>
+
+                    <form id="addServiceForm">
+                        <div class="form-group">
+                            <label for="serviceName">Nama Jasa</label>
+                            <input type="text" id="serviceName" placeholder="Contoh: Pembuatan Paspor" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="serviceIcon">Ikon</label>
+                            <select id="serviceIcon">
+                                <option value="📋">📋 Dokumen</option>
+                                <option value="🪪">🪪 Kartu Identitas</option>
+                                <option value="🏦">🏦 Perbankan</option>
+                                <option value="📄">📄 Surat</option>
+                                <option value="🧾">🧾 Pajak</option>
+                                <option value="🏠">🏠 Properti</option>
+                                <option value="🚗">🚗 Kendaraan</option>
+                                <option value="✈️">✈️ Perjalanan</option>
+                                <option value="💼">💼 Bisnis</option>
+                                <option value="⚖️">⚖️ Hukum</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="serviceDesc">Deskripsi Layanan</label>
+                            <textarea id="serviceDesc" placeholder="Jelaskan layanan secara singkat..."
+                                required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Tambah Jasa</button>
+                    </form>
+                </div>
+
+                <!-- Service List -->
+                <div class="dash-card">
+                    <h2>📦 Daftar Semua Jasa</h2>
+                    <div class="service-list" id="serviceList">
+                        <!-- Rendered by JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/dashboard.js"></script>
+</body>
+
+</html>

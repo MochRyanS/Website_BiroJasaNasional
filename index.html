@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biro Jasa Nasional — Kalimantan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <!-- ===== HEADER / NAVIGATION ===== -->
+    <header class="site-header" id="siteHeader">
+        <div class="header-inner">
+            <a href="index.html" class="logo-link">
+                <img src="image/logo_birojasanasional.png"
+                    alt="Logo Biro Jasa Nasional" class="logo-img">
+                <div class="logo-text">
+                    <span class="logo-title">Biro Jasa Nasional</span>
+                    <span class="logo-subtitle">Kalimantan</span>
+                </div>
+            </a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="main-nav" id="mainNav">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#jasa" class="nav-link">Jasa</a></li>
+                    <li><a href="#tentang" class="nav-link">Tentang</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                    <li><a href="login.html" class="nav-link nav-login">Login Admin</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content animate-on-scroll fade-in">
+            <h1 class="hero-title">Solusi Lengkap<br><em>Pengurusan Dokumen</em><br>di Kalimantan</h1>
+            <p class="hero-desc">Kami membantu Anda mengurus segala kebutuhan administrasi dan perizinan dengan cepat,
+                aman, dan profesional. Tidak perlu ribet — serahkan pada ahlinya.</p>
+            <div class="hero-actions">
+                <a href="#jasa" class="btn btn-primary">Lihat Layanan Kami</a>
+                <a href="https://wa.me/6282199701160?text=Halo%2C%20saya%20ingin%20konsultasi%20tentang%20layanan%20Biro%20Jasa%20Nasional"
+                    class="btn btn-outline" target="_blank" rel="noopener">Konsultasi Gratis</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="about-section" id="tentang">
+        <div class="container">
+            <div class="about-grid animate-on-scroll slide-up">
+                <div class="about-image-wrapper">
+                    <img src="image/timbirojasanasional.png"
+                        alt="Tim Biro Jasa Nasional" class="about-img">
+                    <div class="about-img-accent"></div>
+                </div>
+                <div class="about-content">
+                    <span class="section-badge">Tentang Kami</span>
+                    <h2 class="section-title">Mitra Terpercaya Anda dalam<br><em>Pengurusan Dokumen</em></h2>
+                    <p class="about-text">
+                        <strong>Biro Jasa Nasional</strong> adalah penyedia layanan pengurusan dokumen dan perizinan
+                        yang berbasis di Kalimantan. Dengan pengalaman lebih dari 7 tahun, kami telah membantu ribuan
+                        individu dan pelaku usaha dalam mengurus berbagai kebutuhan administrasi.
+                    </p>
+                    <p class="about-text">
+                        Kami memahami bahwa proses birokrasi bisa menjadi rumit dan memakan waktu. Oleh karena itu, tim
+                        profesional kami hadir untuk memastikan setiap dokumen Anda diproses dengan <em>tepat, cepat,
+                            dan transparan</em>.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <span class="feature-icon">📋</span>
+                            <div>
+                                <strong>Proses Transparan</strong>
+                                <p>Setiap tahap pengurusan dapat dipantau secara real-time</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">⚡</span>
+                            <div>
+                                <strong>Cepat & Efisien</strong>
+                                <p>Waktu pengurusan lebih singkat dibanding mengurus sendiri</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🛡️</span>
+                            <div>
+                                <strong>Legal & Aman</strong>
+                                <p>Semua proses sesuai prosedur resmi yang berlaku</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== NATURE DIVIDER ===== -->
+    <section class="nature-divider">
+        <img src="image/daerahkalimantan.png"
+            alt="Kalimantan" class="nature-img">
+        <div class="nature-overlay"></div>
+        <div class="nature-content animate-on-scroll fade-in">
+            <h2>Melayani Seluruh Wilayah Kalimantan</h2>
+            <p>Dari Kota Banjarmasin hingga pelosok Kalimantan, kami siap membantu Anda.</p>
+        </div>
+    </section>
+
+    <!-- ===== SERVICES SECTION ===== -->
+    <section class="services-section" id="jasa">
+        <div class="container">
+            <div class="section-header animate-on-scroll fade-in">
+                <span class="section-badge">Layanan Kami</span>
+                <h2 class="section-title">Jasa yang Kami <em>Tawarkan</em></h2>
+                <p class="section-desc">Pilih layanan yang Anda butuhkan, klik tombol "Pesan via WhatsApp" untuk
+                    langsung terhubung dengan tim kami.</p>
+            </div>
+            <div class="services-grid" id="servicesGrid">
+                <!-- Default services will be rendered by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== WHY CHOOSE US SECTION ===== -->
+    <section class="why-section">
+        <div class="container">
+            <div class="section-header animate-on-scroll fade-in">
+                <span class="section-badge">Keunggulan Kami</span>
+                <h2 class="section-title">Mengapa Memilih <em>Biro Jasa Nasional?</em></h2>
+                <p class="section-desc">Kami berkomitmen memberikan pelayanan terbaik dengan standar profesional tinggi.
+                </p>
+            </div>
+            <div class="why-grid">
+                <div class="why-card animate-on-scroll slide-up">
+                    <div class="why-card-number">01</div>
+                    <h3>Proses Cepat</h3>
+                    <p>Waktu pengurusan dokumen lebih singkat hingga 50% dibandingkan mengurus sendiri. Kami memahami
+                        alur birokrasi dengan baik.</p>
+                </div>
+                <div class="why-card animate-on-scroll slide-up">
+                    <div class="why-card-number">02</div>
+                    <h3>Harga Transparan</h3>
+                    <p>Tidak ada biaya tersembunyi. Semua biaya diinformasikan di awal sebelum proses dimulai, sehingga
+                        Anda bisa merencanakan anggaran.</p>
+                </div>
+                <div class="why-card animate-on-scroll slide-up">
+                    <div class="why-card-number">03</div>
+                    <h3>Tim Berpengalaman</h3>
+                    <p>Didukung oleh tim profesional dengan pengalaman lebih dari 7 tahun di bidang pengurusan dokumen
+                        dan perizinan.</p>
+                </div>
+                <div class="why-card animate-on-scroll slide-up">
+                    <div class="why-card-number">04</div>
+                    <h3>Jaminan Keamanan</h3>
+                    <p>Data dan dokumen Anda dijaga kerahasiaannya. Semua proses dilakukan sesuai prosedur resmi yang
+                        berlaku.</p>
+                </div>
+                <div class="why-card animate-on-scroll slide-up">
+                    <div class="why-card-number">05</div>
+                    <h3>Layanan Konsultasi</h3>
+                    <p>Konsultasi awal GRATIS untuk membantu Anda memahami persyaratan dan proses pengurusan dokumen
+                        yang dibutuhkan.</p>
+                </div>
+                <div class="why-card animate-on-scroll slide-up">
+                    <div class="why-card-number">06</div>
+                    <h3>Update Real-time</h3>
+                    <p>Pantau progres pengurusan dokumen Anda secara real-time melalui WhatsApp. Kami selalu memberikan
+                        update terkini.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROCESS / HOW IT WORKS SECTION ===== -->
+    <section class="process-section">
+        <div class="container">
+            <div class="section-header animate-on-scroll fade-in">
+                <span class="section-badge">Cara Kerja</span>
+                <h2 class="section-title">Bagaimana <em>Prosesnya?</em></h2>
+                <p class="section-desc">Hanya 4 langkah mudah untuk menyelesaikan pengurusan dokumen Anda.</p>
+            </div>
+            <div class="process-steps">
+                <div class="process-step animate-on-scroll slide-up">
+                    <div class="process-step-icon">💬</div>
+                    <div class="process-step-line"></div>
+                    <h3>1. Konsultasi</h3>
+                    <p>Hubungi kami via WhatsApp untuk konsultasi kebutuhan dokumen Anda. Tim kami akan memberikan
+                        informasi lengkap.</p>
+                </div>
+                <div class="process-step animate-on-scroll slide-up">
+                    <div class="process-step-icon">📝</div>
+                    <div class="process-step-line"></div>
+                    <h3>2. Kirim Berkas</h3>
+                    <p>Siapkan dan kirimkan berkas persyaratan yang dibutuhkan. Kami akan memverifikasi kelengkapannya.
+                    </p>
+                </div>
+                <div class="process-step animate-on-scroll slide-up">
+                    <div class="process-step-icon">⚙️</div>
+                    <div class="process-step-line"></div>
+                    <h3>3. Proses</h3>
+                    <p>Tim kami akan mengurus seluruh proses pengurusan dokumen. Anda akan mendapat update progres
+                        secara berkala.</p>
+                </div>
+                <div class="process-step animate-on-scroll slide-up">
+                    <div class="process-step-icon">✅</div>
+                    <div class="process-step-line"></div>
+                    <h3>4. Selesai</h3>
+                    <p>Dokumen selesai dan siap diambil atau dikirimkan ke alamat Anda. Cepat, mudah, dan terpercaya!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FAQ SECTION ===== -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <div class="section-header animate-on-scroll fade-in">
+                <span class="section-badge">FAQ</span>
+                <h2 class="section-title">Pertanyaan yang <em>Sering Diajukan</em></h2>
+                <p class="section-desc">Temukan jawaban atas pertanyaan umum seputar layanan kami.</p>
+            </div>
+            <div class="faq-list animate-on-scroll slide-up">
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Apa saja persyaratan untuk cetak KTP baru?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Untuk cetak KTP baru, Anda memerlukan: Fotokopi Kartu Keluarga (KK), Surat pengantar dari
+                            RT/RW, Pas foto 3x4 (latar biru), dan formulir permohonan. Jika KTP hilang, diperlukan surat
+                            kehilangan dari kepolisian.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Berapa lama proses pengurusan NIB?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Proses pengurusan NIB melalui sistem OSS biasanya memakan waktu 2-5 hari kerja, tergantung
+                            kelengkapan berkas dan jenis usaha. Kami akan membantu memastikan semua persyaratan
+                            terpenuhi agar prosesnya lebih cepat.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Apakah data saya aman?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Ya, keamanan data klien adalah prioritas utama kami. Semua dokumen dan data pribadi Anda
+                            dijaga kerahasiaannya dan hanya digunakan untuk keperluan pengurusan yang diminta. Setelah
+                            proses selesai, berkas fisik akan dikembalikan kepada Anda.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Bagaimana cara melakukan pembayaran?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Pembayaran dapat dilakukan melalui transfer bank (BCA, BRI, BNI, Mandiri), e-wallet (GoPay,
+                            OVO, Dana), atau tunai langsung di kantor kami. Pembayaran dilakukan setelah kesepakatan
+                            harga dan sebelum proses dimulai.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Apakah bisa mengurus dokumen dari luar kota?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Tentu bisa! Kami melayani pengurusan dokumen dari seluruh wilayah Kalimantan. Anda cukup
+                            mengirimkan berkas persyaratan melalui ekspedisi atau secara digital (scan/foto). Dokumen
+                            yang sudah selesai juga bisa kami kirimkan ke alamat Anda.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Apa itu BI Checking dan mengapa penting?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>BI Checking (sekarang SLIK OJK) adalah pengecekan riwayat kredit seseorang. Ini penting untuk
+                            mengetahui status kredit Anda sebelum mengajukan pinjaman, KPR, atau kredit kendaraan.
+                            Dengan mengetahui skor kredit, Anda bisa mempersiapkan diri lebih baik.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Apakah ada garansi jika dokumen ditolak?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Kami memberikan garansi pengurusan ulang tanpa biaya tambahan jika penolakan terjadi bukan
+                            karena kesalahan data dari klien. Sebelum memulai proses, kami selalu memverifikasi
+                            kelengkapan berkas untuk meminimalkan risiko penolakan.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Jam operasional kantor Biro Jasa Nasional?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Kantor kami buka Senin — Jumat pukul 08:00 — 17:00 WITA, dan Sabtu pukul 08:00 — 12:00 WITA.
+                            Untuk konsultasi via WhatsApp, kami melayani setiap hari termasuk hari libur dari pukul
+                            08:00 — 21:00 WITA.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIAL / CTA SECTION ===== -->
+    <section class="cta-section">
+        <div class="container animate-on-scroll slide-up">
+            <div class="cta-card">
+                <h2>Butuh Bantuan Pengurusan Dokumen?</h2>
+                <p>Jangan ragu untuk menghubungi kami. Konsultasi awal <strong>GRATIS</strong> — kami siap membantu Anda
+                    kapan saja.</p>
+                <a href="https://wa.me/6282199701160?text=Halo%2C%20saya%20ingin%20konsultasi%20tentang%20layanan%20Biro%20Jasa%20Nasional"
+                    class="btn btn-primary btn-lg" target="_blank" rel="noopener">
+                    💬 Hubungi Kami Sekarang
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-about">
+                    <div class="footer-logo">
+                        <img src="image/logo_birojasanasional.png"
+                            alt="Logo" class="footer-logo-img">
+                        <span>Biro Jasa Nasional</span>
+                    </div>
+                    <p>Penyedia layanan pengurusan dokumen dan perizinan terpercaya di Kalimantan. Cepat, aman, dan
+                        profesional.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Jam Operasional</h4>
+                    <ul class="footer-list">
+                        <li>
+                            <span class="op-day">Senin — Jumat</span>
+                            <span class="op-time">08:00 — 17:00 WITA</span>
+                        </li>
+                        <li>
+                            <span class="op-day">Sabtu</span>
+                            <span class="op-time">08:00 — 12:00 WITA</span>
+                        </li>
+                        <li>
+                            <span class="op-day">Minggu & Hari Libur</span>
+                            <span class="op-time">Tutup</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Kontak</h4>
+                    <ul class="footer-list">
+                        <li>📍 JL Yos Sudarso III GG. Beringin Nomor 74,
+                            Desa/Kelurahan Teluk Lingga, Kecamatan Sangatta Utara,
+                            Kabupaten Kutai Timur, Provinsi Kalimantan Timur
+                        </li>
+                        <li>📞 +62 821-9970-1160</li>
+                        <li>✉️ <a href="/cdn-cgi/l/email-protection" class="__cf_email__"
+                                data-cfemail="f0999e969fb09299829f9a9183919e9183999f9e919cde9994">[email&#160;protected]</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigasi</h4>
+                    <ul class="footer-list footer-nav-list">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#jasa">Layanan</a></li>
+                        <li><a href="#tentang">Tentang Kami</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="login.html">Login Admin</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-divider"></div>
+                <p>&copy; 2026 Biro Jasa Nasional — NIB: 1703260165394 a.n. <strong>JUMRANSYAH</strong>. Seluruh
+                    hak dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+    <script type="module" src="assets/script.js"></script>
+</body>
+
+</html>
